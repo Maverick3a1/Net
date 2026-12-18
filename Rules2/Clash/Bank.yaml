@@ -1,14 +1,17 @@
 # NAME: Bank
-# UPDATED: 2026-12-18
-# SOURCE: local, accademia, ripestat, v2fly
+# UPDATED: 2026-12-19
+# SOURCE: local, lingjing, lufsx, luxinyu, ripestat, v2fly, xkww3n
 # VENDORS: 17
-# DOMAIN-SUFFIX: 122
+# DOMAIN: 5
+# DOMAIN-SUFFIX: 211
 # IP-CIDR: 7
 # IP-CIDR6: 6
-# TOTAL: 135
+# TOTAL: 229
 payload:
 
   # ==================== 汇丰 HSBC ====================
+  - DOMAIN,cdnhsbcrhostorage.azureedge.net
+  - DOMAIN,hsbc.edge.sdk.awswaf.com
   - DOMAIN-SUFFIX,hsbc.com.hk
   - DOMAIN-SUFFIX,hsbc.com
   - DOMAIN-SUFFIX,hsbcnet.com
@@ -31,6 +34,50 @@ payload:
   - DOMAIN-SUFFIX,firstdirect.com
   - DOMAIN-SUFFIX,mandsbank.com
   - DOMAIN-SUFFIX,bank.marksandspencer.com
+  - DOMAIN-SUFFIX,hsbcusa.com
+  - DOMAIN-SUFFIX,advantage.com.tr
+  - DOMAIN-SUFFIX,firstdirect.co.uk
+  - DOMAIN-SUFFIX,hsbc.co.il
+  - DOMAIN-SUFFIX,hsbc.com.kw
+  - DOMAIN-SUFFIX,hsbc.com.lk
+  - DOMAIN-SUFFIX,hsbc.com.sa
+  - DOMAIN-SUFFIX,hsbc.cz
+  - DOMAIN-SUFFIX,hsbc.es
+  - DOMAIN-SUFFIX,hsbc.ie
+  - DOMAIN-SUFFIX,hsbc.it
+  - DOMAIN-SUFFIX,hsbc.mx
+  - DOMAIN-SUFFIX,hsbc.nl
+  - DOMAIN-SUFFIX,hsbc.om
+  - DOMAIN-SUFFIX,hsbc.pl
+  - DOMAIN-SUFFIX,hsbc.se
+  - DOMAIN-SUFFIX,hsbc.us
+  - DOMAIN-SUFFIX,hsbcadvance.co.in
+  - DOMAIN-SUFFIX,hsbcadvance.com.hk
+  - DOMAIN-SUFFIX,hsbcadvance.com.mx
+  - DOMAIN-SUFFIX,hsbcadvance.com.my
+  - DOMAIN-SUFFIX,hsbcadvance.com.ph
+  - DOMAIN-SUFFIX,hsbcadvance.com.sg
+  - DOMAIN-SUFFIX,hsbcadvance.in
+  - DOMAIN-SUFFIX,hsbcadvance.my
+  - DOMAIN-SUFFIX,hsbcadvance.ph
+  - DOMAIN-SUFFIX,hsbcadvanceusa.com
+  - DOMAIN-SUFFIX,hsbcamanah.my
+  - DOMAIN-SUFFIX,hsbccreditcard.com
+  - DOMAIN-SUFFIX,hsbcmalta.com
+  - DOMAIN-SUFFIX,hsbcnet.co.uk
+  - DOMAIN-SUFFIX,hsbcportfoy.com.tr
+  - DOMAIN-SUFFIX,hsbcpremier.co.in
+  - DOMAIN-SUFFIX,hsbcpremier.com.au
+  - DOMAIN-SUFFIX,hsbcpremier.com.hk
+  - DOMAIN-SUFFIX,hsbcpremier.com.mx
+  - DOMAIN-SUFFIX,hsbcpremier.com.my
+  - DOMAIN-SUFFIX,hsbcpremier.com.ph
+  - DOMAIN-SUFFIX,hsbcpremier.com.sg
+  - DOMAIN-SUFFIX,hsbcpremier.com.vn
+  - DOMAIN-SUFFIX,hsbcpremierusa.com
+  - DOMAIN-SUFFIX,hsbcseguros.com.mx
+  - DOMAIN-SUFFIX,hsbcyatirim.com.tr
+  - DOMAIN-SUFFIX,zing.me
   - DOMAIN-SUFFIX,hsbc
   - DOMAIN-SUFFIX,hsbc.net
   - DOMAIN-SUFFIX,hsbcinnovationbanking.com
@@ -85,6 +132,8 @@ payload:
   - DOMAIN-SUFFIX,hangsenginvestment.com
 
   # ==================== 中银香港 BOCHK ====================
+  - DOMAIN,bochk01.etdsinfo.com
+  - DOMAIN,bochk02.etdsinfo.com
   - DOMAIN-SUFFIX,bochk.com
   - DOMAIN-SUFFIX,boccc.com.hk
   - DOMAIN-SUFFIX,bochkam.com
@@ -97,11 +146,16 @@ payload:
   - DOMAIN-SUFFIX,bankofchina.com.la
   - DOMAIN-SUFFIX,bankofchina.com.ph
   - DOMAIN-SUFFIX,bankofchina.com.vn
+  - DOMAIN-SUFFIX,bocgroup.com
   - IP-CIDR,202.127.168.0/21,no-resolve
 
   # ==================== 工银亚洲 ICBC (Asia) ====================
   - DOMAIN-SUFFIX,icbcasia.com
   - DOMAIN-SUFFIX,icbc.com.hk
+  - DOMAIN-SUFFIX,myebankasia.icbc.com.cn
+  - DOMAIN-SUFFIX,mobilehk.icbc.com.cn
+  - DOMAIN-SUFFIX,icbc-asia.icbc.com.cn
+  - DOMAIN-SUFFIX,corpebankasia.icbc.com.cn
   - IP-CIDR,203.34.252.0/23,no-resolve
   - IP-CIDR6,2001:df7:dc80::/48,no-resolve
 
@@ -121,6 +175,7 @@ payload:
 
   # ==================== 招商永隆银行 CMB Wing Lung ====================
   - DOMAIN-SUFFIX,cmbwinglungbank.com
+  - DOMAIN-SUFFIX,winglungbank.com
 
   # ==================== 中信银行（国际）CNCBI ====================
   - DOMAIN-SUFFIX,cncbinternational.com
@@ -132,16 +187,22 @@ payload:
   - DOMAIN-SUFFIX,zainvest.group
   - DOMAIN-SUFFIX,zajourney.com
   - DOMAIN-SUFFIX,zebracredit.com
+  - DOMAIN-SUFFIX,zabank.com
+  - DOMAIN-SUFFIX,zafinsvc.com
 
   # ==================== Mox Bank ====================
   - DOMAIN-SUFFIX,mox.com
+  - DOMAIN-SUFFIX,moxbank.com
 
   # ==================== 汇立银行 WeLab Bank ====================
   - DOMAIN-SUFFIX,welab.bank
   - DOMAIN-SUFFIX,welab.co
+  - DOMAIN-SUFFIX,welab.com.hk
+  - DOMAIN-SUFFIX,welab.hk
 
   # ==================== 理慧银行 livi bank ====================
   - DOMAIN-SUFFIX,livibank.com
+  - DOMAIN-SUFFIX,livi.com
 
   # ==================== 天星银行 Airstar Bank ====================
   - DOMAIN-SUFFIX,airstarbank.com
@@ -149,11 +210,13 @@ payload:
 
   # ==================== 平安壹账通银行 PAObank ====================
   - DOMAIN-SUFFIX,paob.com.hk
+  - DOMAIN-SUFFIX,pingandb.com
 
   # ==================== 富融银行 Fusion Bank ====================
   - DOMAIN-SUFFIX,fusionbank.com
 
   # ==================== 蚂蚁银行 Ant Bank（香港 / 澳门） ====================
+  - DOMAIN,antbank-cdn.marmot-cloud.com
   - DOMAIN-SUFFIX,antbank.hk
   - DOMAIN-SUFFIX,antbank.mo
 
@@ -166,6 +229,38 @@ payload:
   - DOMAIN-SUFFIX,ezremitglobal.com
   - DOMAIN-SUFFIX,bondsupermart.com
   - DOMAIN-SUFFIX,ifastfinancial.com
+  - DOMAIN-SUFFIX,fundsupermart.com.hk
+  - DOMAIN-SUFFIX,ifastglobalbank.com
+  - DOMAIN-SUFFIX,ifastglobalbank.co.uk
+  - DOMAIN-SUFFIX,bondsupermart.com.my
+  - DOMAIN-SUFFIX,finpro365.sg
+  - DOMAIN-SUFFIX,fsm.com.hk
+  - DOMAIN-SUFFIX,fsm.hk
+  - DOMAIN-SUFFIX,fsmglobal.hk
+  - DOMAIN-SUFFIX,fsmglobal.sg
+  - DOMAIN-SUFFIX,fsmone.com.sg
+  - DOMAIN-SUFFIX,fundsupermart.com.my
+  - DOMAIN-SUFFIX,fundsupermart.com.sg
+  - DOMAIN-SUFFIX,fundsupermart.my
+  - DOMAIN-SUFFIX,fundsupermart.sg
+  - DOMAIN-SUFFIX,ifastbond.com
+  - DOMAIN-SUFFIX,ifastepension.com.hk
+  - DOMAIN-SUFFIX,ifastepension.com.my
+  - DOMAIN-SUFFIX,ifastfinancial.com.sg
+  - DOMAIN-SUFFIX,ifastfm.com.sg
+  - DOMAIN-SUFFIX,ifastgb.co.uk
+  - DOMAIN-SUFFIX,ifastglobalhub.ai
+  - DOMAIN-SUFFIX,ifastglobalhub.com
+  - DOMAIN-SUFFIX,ifastglobalview.com
+  - DOMAIN-SUFFIX,ifastgm.com.hk
+  - DOMAIN-SUFFIX,ifastgm.com.my
+  - DOMAIN-SUFFIX,ifastgm.com.sg
+  - DOMAIN-SUFFIX,ifastgp.com.sg
+  - DOMAIN-SUFFIX,ifastpensions.com
+  - DOMAIN-SUFFIX,ifastsecurities.com
+  - DOMAIN-SUFFIX,timplace.com.sg
+  - DOMAIN-SUFFIX,timplace.hk
+  - DOMAIN-SUFFIX,timplace.sg
   - DOMAIN-SUFFIX,fsmone.com
   - DOMAIN-SUFFIX,fsmone.com.my
   - DOMAIN-SUFFIX,fundsupermart.com

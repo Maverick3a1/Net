@@ -1,6 +1,6 @@
 # NAME: AI
-# UPDATED: 2026-12-18
-# SOURCE: local, acl4ssr, dler, repcz, ripestat, sukkaw, szkane, v2fly
+# UPDATED: 2026-12-19
+# SOURCE: local, acl4ssr, dler, lingjing, logicrw, lufsx, openai-voice, ripestat, szkane, v2fly
 # VENDORS: 2
 # DOMAIN-SUFFIX: 24
 # DOMAIN-KEYWORD: 3
@@ -494,7 +494,7 @@ IP-CIDR,40.124.24.47/32,no-resolve
 IP-CIDR,48.100.128.0/19,no-resolve
 IP-CIDR,48.100.255.0/24,no-resolve
 IP-CIDR,48.101.196.0/22,no-resolve
-IP-CIDR,48.101.200.0/23,no-resolve
+IP-CIDR,48.101.200.0/22,no-resolve
 IP-CIDR,48.101.204.0/23,no-resolve
 IP-CIDR,48.193.40.95/32,no-resolve
 IP-CIDR,48.193.41.10/32,no-resolve

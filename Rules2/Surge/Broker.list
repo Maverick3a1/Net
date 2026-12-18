@@ -1,11 +1,11 @@
 # NAME: Broker
-# UPDATED: 2026-12-18
-# SOURCE: local, forecho, ripestat, v2fly
+# UPDATED: 2026-12-19
+# SOURCE: local, forecho, lingjing, luxinyu, ripestat, v2fly
 # VENDORS: 8
-# DOMAIN: 2
-# DOMAIN-SUFFIX: 140
+# DOMAIN: 9
+# DOMAIN-SUFFIX: 261
 # IP-CIDR: 78
-# TOTAL: 220
+# TOTAL: 348
 
 # ==================== 富途 Futu / moomoo ====================
 DOMAIN-SUFFIX,futunn.com
@@ -13,6 +13,12 @@ DOMAIN-SUFFIX,futuhk.com
 DOMAIN-SUFFIX,futustatic.com
 DOMAIN-SUFFIX,moomoo.com
 DOMAIN-SUFFIX,futucrypto.com
+DOMAIN-SUFFIX,futuclearing.com
+DOMAIN-SUFFIX,futuhk8.com
+DOMAIN-SUFFIX,fututrust.com
+DOMAIN-SUFFIX,panthertrade.com
+DOMAIN-SUFFIX,moomoo.ca
+DOMAIN-SUFFIX,moomootrust.com
 DOMAIN-SUFFIX,futu.cn
 DOMAIN-SUFFIX,futu.link
 DOMAIN-SUFFIX,futu5.com
@@ -54,6 +60,7 @@ DOMAIN-SUFFIX,futubos.com
 DOMAIN-SUFFIX,futuie.com
 DOMAIN-SUFFIX,futuhainan.com
 DOMAIN-SUFFIX,moomoobull.com
+DOMAIN-SUFFIX,moomoocrypto.com
 
 # ==================== 老虎证券 Tiger Brokers ====================
 DOMAIN-SUFFIX,itiger.com
@@ -67,6 +74,67 @@ DOMAIN-SUFFIX,iotaskyty.com
 DOMAIN-SUFFIX,tigr.link
 DOMAIN-SUFFIX,tigerbrokers.net
 DOMAIN-SUFFIX,itradeup.com
+DOMAIN-SUFFIX,tigrdw.com
+DOMAIN-SUFFIX,skytigris.com
+DOMAIN-SUFFIX,tigerbrokers.com.hk
+DOMAIN-SUFFIX,tigersecurities.com
+DOMAIN-SUFFIX,tigertrader.app
+DOMAIN-SUFFIX,tigerbrokers.com.au
+DOMAIN-SUFFIX,tigerbrokers.com.sg
+DOMAIN-SUFFIX,atigrpulse.com
+DOMAIN-SUFFIX,atigrzen.com
+DOMAIN-SUFFIX,etasphere.com
+DOMAIN-SUFFIX,gotigerhk.com
+DOMAIN-SUFFIX,itigertrader.com
+DOMAIN-SUFFIX,thetigerbrokers.com
+DOMAIN-SUFFIX,tigerhkgo.com
+DOMAIN-SUFFIX,tigrgood.com
+DOMAIN-SUFFIX,tigrwd.com
+DOMAIN-SUFFIX,atigrburst.com
+DOMAIN-SUFFIX,atigrcrest.com
+DOMAIN-SUFFIX,atigrdive.com
+DOMAIN-SUFFIX,atigreclipse.com
+DOMAIN-SUFFIX,atigrnest.com
+DOMAIN-SUFFIX,atigrnexa.com
+DOMAIN-SUFFIX,atigrnova.com
+DOMAIN-SUFFIX,atigrvibe.com
+DOMAIN-SUFFIX,btigmagic.com
+DOMAIN-SUFFIX,etaspherea.com
+DOMAIN-SUFFIX,etasphereb.com
+DOMAIN-SUFFIX,goodtigr.com
+DOMAIN-SUFFIX,hellotigr.com
+DOMAIN-SUFFIX,heytigers.com
+DOMAIN-SUFFIX,igrtrade.app
+DOMAIN-SUFFIX,imtigers.com
+DOMAIN-SUFFIX,itigertrade.app
+DOMAIN-SUFFIX,itigertrades.com
+DOMAIN-SUFFIX,itigerup.cn
+DOMAIN-SUFFIX,itigerup.com.cn
+DOMAIN-SUFFIX,itigerup.net.cn
+DOMAIN-SUFFIX,marsco.com
+DOMAIN-SUFFIX,mydigiuc.com
+DOMAIN-SUFFIX,mytigerbrokers.com
+DOMAIN-SUFFIX,tiger-trust.com
+DOMAIN-SUFFIX,tigerbaas.com
+DOMAIN-SUFFIX,tigerbrokers.hk
+DOMAIN-SUFFIX,tigeresop.com
+DOMAIN-SUFFIX,tigerhello.com
+DOMAIN-SUFFIX,tigermarketb.com
+DOMAIN-SUFFIX,tigermarketd.com
+DOMAIN-SUFFIX,tigermarketf.com
+DOMAIN-SUFFIX,tigermarketl.com
+DOMAIN-SUFFIX,tigermarketn.com
+DOMAIN-SUFFIX,tigermarketq.com
+DOMAIN-SUFFIX,tigermarketr.com
+DOMAIN-SUFFIX,tigermarketv.com
+DOMAIN-SUFFIX,tigermarketw.com
+DOMAIN-SUFFIX,tigertrade.app
+DOMAIN-SUFFIX,tradertiger.com
+DOMAIN-SUFFIX,tradetiger.app
+DOMAIN-SUFFIX,tradingfront.com
+DOMAIN-SUFFIX,ttm.financial
+DOMAIN-SUFFIX,upfintecham.com
+DOMAIN-SUFFIX,uponeshare.com
 DOMAIN-SUFFIX,itigergrowth.com
 DOMAIN-SUFFIX,itigergrowtha.com
 DOMAIN-SUFFIX,skytigris.cn
@@ -77,10 +145,15 @@ DOMAIN-SUFFIX,zhijianfengyi.cn
 DOMAIN-SUFFIX,zhijianfengyi.com
 DOMAIN-SUFFIX,tigerbrokers.com
 DOMAIN-SUFFIX,tigerbrokers.nz
+DOMAIN-SUFFIX,itigertech.com
 
 # ==================== 长桥 Longbridge / LongPort ====================
+DOMAIN,lb-hk-desktop.oss-cn-hongkong.aliyuncs.com
 DOMAIN-SUFFIX,longbridge.com
 DOMAIN-SUFFIX,longportapp.com
+DOMAIN-SUFFIX,longbridge.com.hk
+DOMAIN-SUFFIX,longportwhale.com
+DOMAIN-SUFFIX,longbridge.xyz
 DOMAIN-SUFFIX,longbridge.cloud
 DOMAIN-SUFFIX,longbridge.cn
 DOMAIN-SUFFIX,longbridge.global
@@ -92,6 +165,7 @@ DOMAIN-SUFFIX,lbctrl.com
 DOMAIN-SUFFIX,lbkrs.com
 DOMAIN-SUFFIX,wbrks.com
 DOMAIN-SUFFIX,longportapp.cn
+DOMAIN-SUFFIX,longbridgewhale.com
 
 # ==================== 华盛通 Valuable Capital ====================
 DOMAIN-SUFFIX,vbkr.com
@@ -101,6 +175,7 @@ DOMAIN-SUFFIX,vbkhk.com
 DOMAIN-SUFFIX,vbkrhk.com
 DOMAIN-SUFFIX,vclbrokers.com
 DOMAIN-SUFFIX,aul711.com
+DOMAIN-SUFFIX,hszq8.cn
 
 # ==================== 嘉信理财 Charles Schwab ====================
 DOMAIN-SUFFIX,schwab.com
@@ -118,6 +193,24 @@ DOMAIN-SUFFIX,charlesschwab.com.sg
 DOMAIN-SUFFIX,tdameritrade.com.sg
 DOMAIN-SUFFIX,schwabglobaltrade.com
 DOMAIN-SUFFIX,schwab.com.cn
+DOMAIN-SUFFIX,amtd.com
+DOMAIN-SUFFIX,charlesschwab.co.uk
+DOMAIN-SUFFIX,charlesschwab.com
+DOMAIN-SUFFIX,charlesschwab.com.au
+DOMAIN-SUFFIX,charlesschwab.com.hk
+DOMAIN-SUFFIX,charlesschwab.hk
+DOMAIN-SUFFIX,ownyourtomorrow.com
+DOMAIN-SUFFIX,schwab.com.au
+DOMAIN-SUFFIX,schwab.hk
+DOMAIN-SUFFIX,schwab.org
+DOMAIN-SUFFIX,schwab.tech
+DOMAIN-SUFFIX,schwabcloud.com
+DOMAIN-SUFFIX,schwabetfs.com
+DOMAIN-SUFFIX,scottrade.com
+DOMAIN-SUFFIX,tdameritrade.com.hk
+DOMAIN-SUFFIX,tdameritradenetwork.com
+DOMAIN-SUFFIX,thinkorswim.com.hk
+DOMAIN-SUFFIX,thinkorswim.com.sg
 DOMAIN-SUFFIX,aboutschwab.com
 DOMAIN-SUFFIX,schwab.co.uk
 DOMAIN-SUFFIX,schwab.com.sg
@@ -131,6 +224,12 @@ IP-CIDR,74.114.36.0/24,no-resolve
 IP-CIDR,162.93.0.0/16,no-resolve
 
 # ==================== 盈透证券 Interactive Brokers ====================
+DOMAIN,ibkr.paxosclients.com
+DOMAIN,ibkr.zerohashforclients.com
+DOMAIN,ebrokerage.sagicor.com
+DOMAIN,invest.blackbull.com
+DOMAIN,portal.inter-il.com
+DOMAIN,portal.mexem.com
 DOMAIN-SUFFIX,interactivebrokers.com
 DOMAIN-SUFFIX,interactivebrokers.com.hk
 DOMAIN-SUFFIX,ibkr.com
@@ -141,6 +240,32 @@ DOMAIN-SUFFIX,ibllc.com
 DOMAIN-SUFFIX,interactivebrokers.ch
 DOMAIN-SUFFIX,interactivebrokers.sg
 DOMAIN-SUFFIX,clientam.com
+DOMAIN-SUFFIX,clientam.co.uk
+DOMAIN-SUFFIX,clientam.com.hk
+DOMAIN-SUFFIX,ibkr.ch
+DOMAIN-SUFFIX,ibkr.hk
+DOMAIN-SUFFIX,ibkr.in
+DOMAIN-SUFFIX,ibkr.jp
+DOMAIN-SUFFIX,ibkr.net
+DOMAIN-SUFFIX,ibkr.org
+DOMAIN-SUFFIX,ibkr.sg
+DOMAIN-SUFFIX,ibkr.us
+DOMAIN-SUFFIX,ibkrcampus.eu
+DOMAIN-SUFFIX,ibkrcampus.net
+DOMAIN-SUFFIX,ibtws.com
+DOMAIN-SUFFIX,interactiveadvisors.com
+DOMAIN-SUFFIX,interactivebrokers.de
+DOMAIN-SUFFIX,interactivebrokers.ee
+DOMAIN-SUFFIX,interactivebrokers.es
+DOMAIN-SUFFIX,interactivebrokers.fr
+DOMAIN-SUFFIX,interactivebrokers.hk
+DOMAIN-SUFFIX,interactivebrokers.hu
+DOMAIN-SUFFIX,interactivebrokers.info
+DOMAIN-SUFFIX,interactivebrokers.it
+DOMAIN-SUFFIX,interactivebrokers.lu
+DOMAIN-SUFFIX,interactivebrokers.me
+DOMAIN-SUFFIX,mobiletws.com
+DOMAIN-SUFFIX,portfolioanalyst.com
 DOMAIN-SUFFIX,ibkr.ca
 DOMAIN-SUFFIX,ibkr.co.in
 DOMAIN-SUFFIX,ibkr.co.uk
@@ -174,6 +299,9 @@ IP-CIDR,217.192.86.0/24,no-resolve
 
 # ==================== 第一证券 Firstrade ====================
 DOMAIN-SUFFIX,firstrade.com
+DOMAIN-SUFFIX,firstrade.net
+DOMAIN-SUFFIX,firstrade.cn
+DOMAIN-SUFFIX,firstrade.us
 
 # ==================== 券商共用基础设施 ====================
 DOMAIN,shortconnv6.im.qcloud.com

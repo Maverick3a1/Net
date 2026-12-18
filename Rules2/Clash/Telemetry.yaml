@@ -1,10 +1,10 @@
 # NAME: Telemetry
-# UPDATED: 2026-12-18
-# SOURCE: local, acl4ssr, dler, forecho, repcz, ripestat, sukkaw, szkane, v2fly
-# VENDORS: 8
+# UPDATED: 2026-12-19
+# SOURCE: local, acl4ssr, dler, forecho, lingjing, lufsx, luxinyu, openai-voice, quixotic, ripestat, szkane, v2fly
+# VENDORS: 9
 # DOMAIN: 15
-# DOMAIN-SUFFIX: 11
-# TOTAL: 26
+# DOMAIN-SUFFIX: 12
+# TOTAL: 27
 payload:
 
   # ==================== AI · OpenAI ====================
@@ -24,6 +24,9 @@ payload:
   - DOMAIN,http-intake.logs.us5.datadoghq.com
   - DOMAIN,browser-intake-us5-datadoghq.com
   - DOMAIN,o1158394.ingest.us.sentry.io
+
+  # ==================== Bank · 蚂蚁银行 Ant Bank（香港 / 澳门） ====================
+  - DOMAIN-SUFFIX,ant-hkbank-linkd.cn-hongkong.log.aliyuncs.com
 
   # ==================== Broker · 富途 Futu / moomoo ====================
   - DOMAIN,collect.us.moomoocrypto.com

@@ -1,17 +1,18 @@
 # NAME: Crypto
-# UPDATED: 2026-12-18
-# SOURCE: local, acl4ssr, dler, repcz, ripestat, szkane, v2fly
+# UPDATED: 2026-12-19
+# SOURCE: local, acl4ssr, dler, logicrw, quixotic, ripestat, szkane, v2fly
 # VENDORS: 8
 # DOMAIN: 2
-# DOMAIN-SUFFIX: 94
+# DOMAIN-SUFFIX: 143
 # DOMAIN-KEYWORD: 2
 # IP-CIDR: 3
-# TOTAL: 101
+# TOTAL: 150
 payload:
 
   # ==================== 币安 Binance ====================
   - DOMAIN-SUFFIX,bnbstatic.com
   - DOMAIN-SUFFIX,bnbchain.org
+  - DOMAIN-SUFFIX,bnbchain.world
   - DOMAIN-SUFFIX,bmwweb.solutions
   - DOMAIN-SUFFIX,bnappweb.black
   - DOMAIN-SUFFIX,bntrace.com
@@ -25,11 +26,11 @@ payload:
   - DOMAIN-SUFFIX,saasexch.info
   - DOMAIN-SUFFIX,saasexch.io
   - DOMAIN-SUFFIX,bnappzh.co
-  - DOMAIN-SUFFIX,bnbzh.ac
   - DOMAIN-SUFFIX,bnappzh.com
   - DOMAIN-SUFFIX,bnappzh.mobi
   - DOMAIN-SUFFIX,bsc.getblock.io
   - DOMAIN-SUFFIX,bscscan.com
+  - DOMAIN-SUFFIX,bnbzh.ac
   - DOMAIN-KEYWORD,binance
 
   # ==================== OKX ====================
@@ -40,11 +41,11 @@ payload:
   - DOMAIN-SUFFIX,okx.cab
   - DOMAIN-SUFFIX,okx.ac
   - DOMAIN-SUFFIX,oklink.com
+  - DOMAIN-SUFFIX,okx.my
   - DOMAIN-SUFFIX,okex.com
   - DOMAIN-SUFFIX,okx.com.cdn.cloudflare.net
   - DOMAIN-SUFFIX,xlayer.tech
-  - DOMAIN-SUFFIX,mokexapp.com
-  - DOMAIN-SUFFIX,wallet.okex.org
+  - DOMAIN-SUFFIX,okex.org
 
   # ==================== Bybit ====================
   - DOMAIN,bybit-exchange.github.io
@@ -68,6 +69,17 @@ payload:
   - DOMAIN-SUFFIX,bybits.org
   - DOMAIN-SUFFIX,bybitx.global
   - DOMAIN-SUFFIX,bytack.com
+  - DOMAIN-SUFFIX,bybit-tr.com
+  - DOMAIN-SUFFIX,bybit.app
+  - DOMAIN-SUFFIX,bybit.co.uk
+  - DOMAIN-SUFFIX,bybitgum.com
+  - DOMAIN-SUFFIX,bybits.io
+  - DOMAIN-SUFFIX,byhkbit.com
+  - DOMAIN-SUFFIX,byreal.io
+  - DOMAIN-SUFFIX,byvault.io
+  - DOMAIN-SUFFIX,fassspay.com
+  - DOMAIN-SUFFIX,fassweb3.com
+  - DOMAIN-SUFFIX,pure-tg.com
   - DOMAIN-SUFFIX,byabcde.com
   - DOMAIN-SUFFIX,byapis.com
   - DOMAIN-SUFFIX,byapps.net
@@ -85,11 +97,31 @@ payload:
   - DOMAIN-SUFFIX,coinbase.com
   - DOMAIN-SUFFIX,coinbase.net
   - DOMAIN-SUFFIX,cbhq.net
+  - DOMAIN-SUFFIX,gdax.com
+  - DOMAIN-SUFFIX,base.org
 
   # ==================== Kraken ====================
   - DOMAIN-SUFFIX,kraken.com
   - DOMAIN-SUFFIX,krakenfx.com
   - DOMAIN-SUFFIX,payward.com
+  - DOMAIN-SUFFIX,krak.app
+  - DOMAIN-SUFFIX,cryptofacilities.com
+  - DOMAIN-SUFFIX,k.xyz
+  - DOMAIN-SUFFIX,krak.finance
+  - DOMAIN-SUFFIX,krak.global
+  - DOMAIN-SUFFIX,krak.io
+  - DOMAIN-SUFFIX,krak.tech
+  - DOMAIN-SUFFIX,krak.us
+  - DOMAIN-SUFFIX,kraken.ca
+  - DOMAIN-SUFFIX,kraken.co
+  - DOMAIN-SUFFIX,kraken.com.au
+  - DOMAIN-SUFFIX,kraken.finance
+  - DOMAIN-SUFFIX,krakenfx.co
+  - DOMAIN-SUFFIX,krakenfx.info
+  - DOMAIN-SUFFIX,krakenfx.me
+  - DOMAIN-SUFFIX,krakenfx.net
+  - DOMAIN-SUFFIX,krakenfx.org
+  - DOMAIN-SUFFIX,krakenfx.us
   - DOMAIN-SUFFIX,kraken.onl
   - IP-CIDR,67.208.234.0/24,no-resolve
   - IP-CIDR,193.118.169.0/24,no-resolve
@@ -101,6 +133,9 @@ payload:
   - DOMAIN-SUFFIX,gateimg.com
   - DOMAIN-SUFFIX,gateio.ws
   - DOMAIN-SUFFIX,gateapi.io
+  - DOMAIN-SUFFIX,gate.hk
+  - DOMAIN-SUFFIX,gate51.club
+  - DOMAIN-SUFFIX,studiotv.net
   - DOMAIN-SUFFIX,gate.tv
   - DOMAIN-SUFFIX,gatedata.org
   - DOMAIN-SUFFIX,gateio.live
@@ -113,6 +148,8 @@ payload:
   - DOMAIN-SUFFIX,htx.com.hk
   - DOMAIN-SUFFIX,hbdm.com
   - DOMAIN-SUFFIX,hbdm.vn
+  - DOMAIN-SUFFIX,hbdm.pro
+  - DOMAIN-SUFFIX,htx.net
   - DOMAIN-SUFFIX,hbabit.com
   - DOMAIN-SUFFIX,hbfile.net
   - DOMAIN-SUFFIX,bitderiv.com
@@ -124,4 +161,16 @@ payload:
   # ==================== MEXC ====================
   - DOMAIN-SUFFIX,mexc.com
   - DOMAIN-SUFFIX,mexc.co
+  - DOMAIN-SUFFIX,365huo.xyz
+  - DOMAIN-SUFFIX,alookzone.com
+  - DOMAIN-SUFFIX,flytogarden.com
+  - DOMAIN-SUFFIX,gdiii.xyz
+  - DOMAIN-SUFFIX,hotbookzone.com
+  - DOMAIN-SUFFIX,mexc.ae
+  - DOMAIN-SUFFIX,mexc.cl
+  - DOMAIN-SUFFIX,mexc.ee
+  - DOMAIN-SUFFIX,mexc.fm
+  - DOMAIN-SUFFIX,mexc.global
+  - DOMAIN-SUFFIX,mexc.us
+  - DOMAIN-SUFFIX,mexceu.com
   - DOMAIN-SUFFIX,mexc.in
