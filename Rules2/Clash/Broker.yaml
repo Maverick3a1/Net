@@ -3,9 +3,9 @@
 # SOURCE: local, forecho, lingjing, luxinyu, ripestat, v2fly
 # VENDORS: 8
 # DOMAIN: 9
-# DOMAIN-SUFFIX: 261
+# DOMAIN-SUFFIX: 269
 # IP-CIDR: 78
-# TOTAL: 348
+# TOTAL: 356
 payload:
 
   # ==================== 富途 Futu / moomoo ====================
@@ -136,6 +136,9 @@ payload:
   - DOMAIN-SUFFIX,ttm.financial
   - DOMAIN-SUFFIX,upfintecham.com
   - DOMAIN-SUFFIX,uponeshare.com
+  - DOMAIN-SUFFIX,tigershowtime.com
+  - DOMAIN-SUFFIX,tigertrade.nz
+  - DOMAIN-SUFFIX,tigertrade.co.nz
   - DOMAIN-SUFFIX,itigergrowth.com
   - DOMAIN-SUFFIX,itigergrowtha.com
   - DOMAIN-SUFFIX,skytigris.cn
@@ -267,6 +270,11 @@ payload:
   - DOMAIN-SUFFIX,interactivebrokers.me
   - DOMAIN-SUFFIX,mobiletws.com
   - DOMAIN-SUFFIX,portfolioanalyst.com
+  - DOMAIN-SUFFIX,interactiveadvisors.co
+  - DOMAIN-SUFFIX,interactiveadvisors.eu
+  - DOMAIN-SUFFIX,interactiveadvisors.info
+  - DOMAIN-SUFFIX,interactiveadvisors.net
+  - DOMAIN-SUFFIX,interactiveadvisors.org
   - DOMAIN-SUFFIX,ibkr.ca
   - DOMAIN-SUFFIX,ibkr.co.in
   - DOMAIN-SUFFIX,ibkr.co.uk

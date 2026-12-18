@@ -2,15 +2,16 @@
 # UPDATED: 2026-12-19
 # SOURCE: local, lingjing, lufsx, luxinyu, ripestat, v2fly, xkww3n
 # VENDORS: 17
-# DOMAIN: 5
-# DOMAIN-SUFFIX: 211
+# DOMAIN: 6
+# DOMAIN-SUFFIX: 215
 # IP-CIDR: 7
 # IP-CIDR6: 6
-# TOTAL: 229
+# TOTAL: 234
 payload:
 
   # ==================== 汇丰 HSBC ====================
   - DOMAIN,cdnhsbcrhostorage.azureedge.net
+  - DOMAIN,log-58144bf0.we-stats.com
   - DOMAIN,hsbc.edge.sdk.awswaf.com
   - DOMAIN-SUFFIX,hsbc.com.hk
   - DOMAIN-SUFFIX,hsbc.com
@@ -78,6 +79,10 @@ payload:
   - DOMAIN-SUFFIX,hsbcseguros.com.mx
   - DOMAIN-SUFFIX,hsbcyatirim.com.tr
   - DOMAIN-SUFFIX,zing.me
+  - DOMAIN-SUFFIX,hsbcyatirim.com
+  - DOMAIN-SUFFIX,liveperson.net
+  - DOMAIN-SUFFIX,lpsnmedia.net
+  - DOMAIN-SUFFIX,online-metrix.net
   - DOMAIN-SUFFIX,hsbc
   - DOMAIN-SUFFIX,hsbc.net
   - DOMAIN-SUFFIX,hsbcinnovationbanking.com
