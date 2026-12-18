@@ -1,0 +1,177 @@
+# NAME: Bank
+# UPDATED: 2026-12-18
+# SOURCE: local, accademia, ripestat, v2fly
+# VENDORS: 17
+# DOMAIN-SUFFIX: 122
+# IP-CIDR: 7
+# IP-CIDR6: 6
+# TOTAL: 135
+
+# ==================== 汇丰 HSBC ====================
+DOMAIN-SUFFIX,hsbc.com.hk
+DOMAIN-SUFFIX,hsbc.com
+DOMAIN-SUFFIX,hsbcnet.com
+DOMAIN-SUFFIX,vv1865.com
+DOMAIN-SUFFIX,hsbc.hk
+DOMAIN-SUFFIX,hsbcpb.com
+DOMAIN-SUFFIX,hsbc.be
+DOMAIN-SUFFIX,hsbc.ch
+DOMAIN-SUFFIX,hsbc.cl
+DOMAIN-SUFFIX,hsbc.co.om
+DOMAIN-SUFFIX,hsbc.co.za
+DOMAIN-SUFFIX,hsbc.com.qa
+DOMAIN-SUFFIX,hsbc.lu
+DOMAIN-SUFFIX,hsbc.my
+DOMAIN-SUFFIX,hsbc.tw
+DOMAIN-SUFFIX,hsbcadvance.com.tw
+DOMAIN-SUFFIX,hsbcpremier.com.tw
+DOMAIN-SUFFIX,hsbc.bank.in
+DOMAIN-SUFFIX,hsbclife.com.sg
+DOMAIN-SUFFIX,firstdirect.com
+DOMAIN-SUFFIX,mandsbank.com
+DOMAIN-SUFFIX,bank.marksandspencer.com
+DOMAIN-SUFFIX,hsbc
+DOMAIN-SUFFIX,hsbc.net
+DOMAIN-SUFFIX,hsbcinnovationbanking.com
+DOMAIN-SUFFIX,hsbcprivatebank.com
+DOMAIN-SUFFIX,hsbc.ae
+DOMAIN-SUFFIX,hsbc.am
+DOMAIN-SUFFIX,hsbc.bm
+DOMAIN-SUFFIX,hsbc.co.id
+DOMAIN-SUFFIX,hsbc.co.in
+DOMAIN-SUFFIX,hsbc.co.kr
+DOMAIN-SUFFIX,hsbc.co.mu
+DOMAIN-SUFFIX,hsbc.co.nz
+DOMAIN-SUFFIX,hsbc.co.th
+DOMAIN-SUFFIX,hsbc.co.uk
+DOMAIN-SUFFIX,hsbc.uk
+DOMAIN-SUFFIX,hsbc.com.ar
+DOMAIN-SUFFIX,hsbc.com.au
+DOMAIN-SUFFIX,hsbc.com.bd
+DOMAIN-SUFFIX,hsbc.com.bh
+DOMAIN-SUFFIX,hsbc.com.br
+DOMAIN-SUFFIX,hsbc.com.eg
+DOMAIN-SUFFIX,hsbc.com.mo
+DOMAIN-SUFFIX,hsbc.com.mt
+DOMAIN-SUFFIX,hsbc.com.mx
+DOMAIN-SUFFIX,hsbc.com.my
+DOMAIN-SUFFIX,hsbcamanah.com.my
+DOMAIN-SUFFIX,hsbc.com.ph
+DOMAIN-SUFFIX,hsbc.com.sg
+DOMAIN-SUFFIX,hsbc.com.tr
+DOMAIN-SUFFIX,hsbc.com.tw
+DOMAIN-SUFFIX,hsbc.com.uy
+DOMAIN-SUFFIX,hsbc.com.vn
+DOMAIN-SUFFIX,hsbc.de
+DOMAIN-SUFFIX,hsbc-alternatives.de
+DOMAIN-SUFFIX,hsbc-transactionservices.de
+DOMAIN-SUFFIX,hsbc-zertifikate.de
+DOMAIN-SUFFIX,hsbc.lk
+DOMAIN-SUFFIX,hsbc.ca
+DOMAIN-SUFFIX,hsbc.co.jp
+DOMAIN-SUFFIX,hsbc.fr
+DOMAIN-SUFFIX,hsbctrinkaus.de
+IP-CIDR,27.110.72.0/21,no-resolve
+IP-CIDR,161.113.192.0/19,no-resolve
+IP-CIDR,203.112.80.0/20,no-resolve
+IP-CIDR6,2406:dc0:235e::/47,no-resolve
+IP-CIDR6,2406:dc0:8850::/47,no-resolve
+IP-CIDR6,2406:dc0:88ca::/47,no-resolve
+
+# ==================== 恒生银行 Hang Seng ====================
+DOMAIN-SUFFIX,hangseng.com
+DOMAIN-SUFFIX,hangsengbank.com
+DOMAIN-SUFFIX,hangsenginvestment.com
+
+# ==================== 中银香港 BOCHK ====================
+DOMAIN-SUFFIX,bochk.com
+DOMAIN-SUFFIX,boccc.com.hk
+DOMAIN-SUFFIX,bochkam.com
+DOMAIN-SUFFIX,boclife.com.hk
+DOMAIN-SUFFIX,boclifeonline.com
+DOMAIN-SUFFIX,boci.com.hk
+DOMAIN-SUFFIX,bankofchina.co.th
+DOMAIN-SUFFIX,bankofchina.com.bn
+DOMAIN-SUFFIX,bankofchina.com.kh
+DOMAIN-SUFFIX,bankofchina.com.la
+DOMAIN-SUFFIX,bankofchina.com.ph
+DOMAIN-SUFFIX,bankofchina.com.vn
+IP-CIDR,202.127.168.0/21,no-resolve
+
+# ==================== 工银亚洲 ICBC (Asia) ====================
+DOMAIN-SUFFIX,icbcasia.com
+DOMAIN-SUFFIX,icbc.com.hk
+IP-CIDR,203.34.252.0/23,no-resolve
+IP-CIDR6,2001:df7:dc80::/48,no-resolve
+
+# ==================== 建银亚洲 CCB (Asia) ====================
+DOMAIN-SUFFIX,asia.ccb.com
+DOMAIN-SUFFIX,hk.ccb.com
+DOMAIN-SUFFIX,ccbasia.com
+DOMAIN-SUFFIX,ccbhk.com
+IP-CIDR,203.89.6.0/23,no-resolve
+IP-CIDR6,2001:df1:f4c0::/48,no-resolve
+
+# ==================== 交通银行（香港）BoCom HK ====================
+DOMAIN-SUFFIX,hk.bankcomm.com
+DOMAIN-SUFFIX,bankcomm.com.hk
+IP-CIDR,103.44.63.0/24,no-resolve
+IP-CIDR6,2407:880:9f00::/48,no-resolve
+
+# ==================== 招商永隆银行 CMB Wing Lung ====================
+DOMAIN-SUFFIX,cmbwinglungbank.com
+
+# ==================== 中信银行（国际）CNCBI ====================
+DOMAIN-SUFFIX,cncbinternational.com
+DOMAIN-SUFFIX,cncbintl.com
+
+# ==================== 众安银行 ZA Bank ====================
+DOMAIN-SUFFIX,za.group
+DOMAIN-SUFFIX,zaticdn.com
+DOMAIN-SUFFIX,zainvest.group
+DOMAIN-SUFFIX,zajourney.com
+DOMAIN-SUFFIX,zebracredit.com
+
+# ==================== Mox Bank ====================
+DOMAIN-SUFFIX,mox.com
+
+# ==================== 汇立银行 WeLab Bank ====================
+DOMAIN-SUFFIX,welab.bank
+DOMAIN-SUFFIX,welab.co
+
+# ==================== 理慧银行 livi bank ====================
+DOMAIN-SUFFIX,livibank.com
+
+# ==================== 天星银行 Airstar Bank ====================
+DOMAIN-SUFFIX,airstarbank.com
+DOMAIN-SUFFIX,elebank.com
+
+# ==================== 平安壹账通银行 PAObank ====================
+DOMAIN-SUFFIX,paob.com.hk
+
+# ==================== 富融银行 Fusion Bank ====================
+DOMAIN-SUFFIX,fusionbank.com
+
+# ==================== 蚂蚁银行 Ant Bank（香港 / 澳门） ====================
+DOMAIN-SUFFIX,antbank.hk
+DOMAIN-SUFFIX,antbank.mo
+
+# ==================== 奕丰 iFAST ====================
+DOMAIN-SUFFIX,ifastgb.com
+DOMAIN-SUFFIX,fsmone.com.hk
+DOMAIN-SUFFIX,ifastfinancial.com.hk
+DOMAIN-SUFFIX,fsm.global
+DOMAIN-SUFFIX,ezremit.com
+DOMAIN-SUFFIX,ezremitglobal.com
+DOMAIN-SUFFIX,bondsupermart.com
+DOMAIN-SUFFIX,ifastfinancial.com
+DOMAIN-SUFFIX,fsmone.com
+DOMAIN-SUFFIX,fsmone.com.my
+DOMAIN-SUFFIX,fundsupermart.com
+DOMAIN-SUFFIX,ifastcapital.com.my
+DOMAIN-SUFFIX,ifastcorp.com
+DOMAIN-SUFFIX,ifastfinancial.co.in
+DOMAIN-SUFFIX,ifastgp.com
+DOMAIN-SUFFIX,ifastgp.com.hk
+DOMAIN-SUFFIX,ifastnetwork.com
+DOMAIN-SUFFIX,ifasttv.com
