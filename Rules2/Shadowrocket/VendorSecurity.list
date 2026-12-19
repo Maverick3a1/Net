@@ -1,0 +1,39 @@
+# NAME: VendorSecurity
+# UPDATED: 2026-12-19
+# SOURCE: local
+# VENDORS: 5
+# DOMAIN: 2
+# DOMAIN-SUFFIX: 20
+# TOTAL: 22
+
+# ==================== Bank · 汇丰 HSBC ====================
+DOMAIN,hsbc.edge.sdk.awswaf.com
+DOMAIN-SUFFIX,we-stats.com
+DOMAIN-SUFFIX,callsign.com
+
+# ==================== Bank · 奕丰 iFAST ====================
+DOMAIN,zapac2.zimperium.com
+
+# ==================== FinTech · Wise ====================
+DOMAIN-SUFFIX,dv.socure.io
+
+# ==================== Crypto · MEXC ====================
+DOMAIN-SUFFIX,turingfraud.net
+
+# ==================== 通用安全服务（多家厂商共用） ====================
+DOMAIN-SUFFIX,challenges.cloudflare.com
+DOMAIN-SUFFIX,arkoselabs.com
+DOMAIN-SUFFIX,hcaptcha.com
+DOMAIN-SUFFIX,recaptcha.net
+DOMAIN-SUFFIX,geetest.com
+DOMAIN-SUFFIX,geevisit.com
+DOMAIN-SUFFIX,gsensebot.com
+DOMAIN-SUFFIX,turing.captcha.qcloud.com
+DOMAIN-SUFFIX,turing.captcha.gtimg.com
+DOMAIN-SUFFIX,ssl.captcha.qq.com
+DOMAIN-SUFFIX,withpersona.com
+DOMAIN-SUFFIX,onfido.com
+DOMAIN-SUFFIX,sumsub.com
+DOMAIN-SUFFIX,online-metrix.net
+DOMAIN-SUFFIX,biocatch.com
+DOMAIN-SUFFIX,sardine.ai

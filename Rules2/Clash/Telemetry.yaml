@@ -3,8 +3,8 @@
 # SOURCE: local, acl4ssr, dler, forecho, lingjing, lufsx, luxinyu, openai-voice, quixotic, ripestat, szkane, v2fly
 # VENDORS: 24
 # DOMAIN: 113
-# DOMAIN-SUFFIX: 12
-# TOTAL: 125
+# DOMAIN-SUFFIX: 14
+# TOTAL: 127
 payload:
 
   # ==================== AI · OpenAI ====================
@@ -179,3 +179,5 @@ payload:
   - DOMAIN,cdn.segment.com
   - DOMAIN,events.launchdarkly.com
   - DOMAIN,engagements.appsflyer.com
+  - DOMAIN-SUFFIX,go-mpulse.net
+  - DOMAIN-SUFFIX,akstat.io

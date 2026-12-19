@@ -2,16 +2,15 @@
 # UPDATED: 2026-12-19
 # SOURCE: local, lingjing, lufsx, luxinyu, ripestat, v2fly, xkww3n
 # VENDORS: 17
-# DOMAIN: 6
-# DOMAIN-SUFFIX: 215
+# DOMAIN: 4
+# DOMAIN-SUFFIX: 213
 # IP-CIDR: 7
 # IP-CIDR6: 6
-# TOTAL: 234
+# TOTAL: 230
 payload:
 
   # ==================== 汇丰 HSBC ====================
   - DOMAIN,cdnhsbcrhostorage.azureedge.net
-  - DOMAIN,hsbc.edge.sdk.awswaf.com
   - DOMAIN-SUFFIX,hsbc.com.hk
   - DOMAIN-SUFFIX,hsbc.com
   - DOMAIN-SUFFIX,hsbcnet.com
@@ -79,7 +78,6 @@ payload:
   - DOMAIN-SUFFIX,hsbcyatirim.com.tr
   - DOMAIN-SUFFIX,zing.me
   - DOMAIN-SUFFIX,hsbcyatirim.com
-  - DOMAIN-SUFFIX,online-metrix.net
   - DOMAIN-SUFFIX,mandsbank.co.uk
   - DOMAIN-SUFFIX,hsbc
   - DOMAIN-SUFFIX,hsbc.net
@@ -122,7 +120,6 @@ payload:
   - DOMAIN-SUFFIX,hsbc.co.jp
   - DOMAIN-SUFFIX,hsbc.fr
   - DOMAIN-SUFFIX,hsbctrinkaus.de
-  - DOMAIN-SUFFIX,we-stats.com
   - IP-CIDR,27.110.72.0/21,no-resolve
   - IP-CIDR,161.113.192.0/19,no-resolve
   - IP-CIDR,203.112.80.0/20,no-resolve
@@ -225,7 +222,6 @@ payload:
   - DOMAIN-SUFFIX,antbank.mo
 
   # ==================== 奕丰 iFAST ====================
-  - DOMAIN,zapac2.zimperium.com
   - DOMAIN-SUFFIX,ifastgb.com
   - DOMAIN-SUFFIX,fsmone.com.hk
   - DOMAIN-SUFFIX,ifastfinancial.com.hk

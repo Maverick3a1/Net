@@ -2,11 +2,11 @@
 # UPDATED: 2026-12-19
 # SOURCE: local, acl4ssr, dler, lingjing, logicrw, lufsx, openai-voice, ripestat, szkane, v2fly
 # VENDORS: 2
-# DOMAIN-SUFFIX: 24
+# DOMAIN-SUFFIX: 22
 # DOMAIN-KEYWORD: 3
 # IP-CIDR: 861
 # IP-CIDR6: 3
-# TOTAL: 891
+# TOTAL: 889
 payload:
 
   # ==================== OpenAI ====================
@@ -14,8 +14,6 @@ payload:
   - DOMAIN-SUFFIX,sora.com
   - DOMAIN-SUFFIX,oaistatic.com
   - DOMAIN-SUFFIX,oaiusercontent.com
-  - DOMAIN-SUFFIX,challenges.cloudflare.com
-  - DOMAIN-SUFFIX,client-api.arkoselabs.com
   - DOMAIN-SUFFIX,crixet.com
   - DOMAIN-SUFFIX,searchgpt.com
   - DOMAIN-KEYWORD,openai
