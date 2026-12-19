@@ -2,8 +2,8 @@
 # UPDATED: 2026-12-19
 # SOURCE: local, lufsx, v2fly
 # VENDORS: 1
-# DOMAIN-SUFFIX: 13
-# TOTAL: 13
+# DOMAIN-SUFFIX: 16
+# TOTAL: 16
 
 # ==================== Wise ====================
 DOMAIN-SUFFIX,wise.com
@@ -19,3 +19,6 @@ DOMAIN-SUFFIX,transferwise.nz
 DOMAIN-SUFFIX,transferwise.sg
 DOMAIN-SUFFIX,transferwise.us
 DOMAIN-SUFFIX,wise.us
+DOMAIN-SUFFIX,transferwise.co.uk
+DOMAIN-SUFFIX,transferwise.tw
+DOMAIN-SUFFIX,transferwise.uk

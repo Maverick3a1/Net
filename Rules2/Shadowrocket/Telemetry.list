@@ -1,10 +1,10 @@
 # NAME: Telemetry
 # UPDATED: 2026-12-19
 # SOURCE: local, acl4ssr, dler, forecho, lingjing, lufsx, luxinyu, openai-voice, quixotic, ripestat, szkane, v2fly
-# VENDORS: 9
-# DOMAIN: 15
+# VENDORS: 24
+# DOMAIN: 113
 # DOMAIN-SUFFIX: 12
-# TOTAL: 27
+# TOTAL: 125
 
 # ==================== AI · OpenAI ====================
 DOMAIN,o207216.ingest.sentry.io
@@ -24,11 +24,108 @@ DOMAIN,http-intake.logs.us5.datadoghq.com
 DOMAIN,browser-intake-us5-datadoghq.com
 DOMAIN,o1158394.ingest.us.sentry.io
 
+# ==================== Bank · 中银香港 BOCHK ====================
+DOMAIN,statistic.bochk.com
+
+# ==================== Bank · 工银亚洲 ICBC (Asia) ====================
+DOMAIN,mobileapm.icbc.com.cn
+
+# ==================== Bank · 众安银行 ZA Bank ====================
+DOMAIN,sentry.za.group
+
+# ==================== Bank · 天星银行 Airstar Bank ====================
+DOMAIN,dedog-report.elebank.com
+
+# ==================== Bank · 平安壹账通银行 PAObank ====================
+DOMAIN,sensorsdata.paob.com.hk
+
 # ==================== Bank · 蚂蚁银行 Ant Bank（香港 / 澳门） ====================
+DOMAIN,telemetry.antbank.hk
+DOMAIN,telemetry.antbank.mo
+DOMAIN,antbank-hk-new-bkfrontendbff-offline.cn-shenzhen.log.aliyuncs.com
+DOMAIN,antbank-mo-bkexpbff-online.cn-hongkong.log.aliyuncs.com
+DOMAIN,antbank-mo-new-bkexpbff-offline.cn-shanghai.log.aliyuncs.com
 DOMAIN-SUFFIX,ant-hkbank-linkd.cn-hongkong.log.aliyuncs.com
 
+# ==================== Bank · 奕丰 iFAST ====================
+DOMAIN,sentry.ifastgb.com
+DOMAIN,sentry.ifastcorp.com
+
+# ==================== FinTech · Wise ====================
+DOMAIN,gtm.wise.com
+DOMAIN,gtm.transferwise.com
+
 # ==================== Broker · 富途 Futu / moomoo ====================
+DOMAIN,collect.futunn.com
+DOMAIN,report.futunn.com
+DOMAIN,dedog-report.futunn.com
+DOMAIN,collect.futuhk.com
+DOMAIN,collect.futuclearing.com
+DOMAIN,collect.futuau.com
+DOMAIN,collect.futuesop.com
+DOMAIN,collect.futufin.com
+DOMAIN,collect.futuhn.com
+DOMAIN,collect.futusg.com
+DOMAIN,collect.fututrade.com
+DOMAIN,collect.fututrustee.com
+DOMAIN,collect.futubull.com
+DOMAIN,collect.panthertrade.com
+DOMAIN,collect.moomoo.com
+DOMAIN,collect.us.moomoo.com
+DOMAIN,collect.ca.moomoo.com
+DOMAIN,collect.jp.moomoo.com
+DOMAIN,collect.my.moomoo.com
+DOMAIN,collect.sg.moomoo.com
+DOMAIN,collect.th.moomoo.com
+DOMAIN,report.moomoo.com
+DOMAIN,dedog-report.moomoo.com
+DOMAIN,gtm.moomoo.com
+DOMAIN,dedog-report.moomooapp.com
+DOMAIN,dedog-report.moomoobull.com
+DOMAIN,dedog-report.moomoocn.com
+DOMAIN,dedog-report.panthertrade.com
+DOMAIN,collect.moomooequity.com
+DOMAIN,collect.moomootrustee.com
+DOMAIN,collect.moomooapp.com
+DOMAIN,collect-us.moomooapp.com
+DOMAIN,collect-ca.moomooapp.com
+DOMAIN,collect-jp.moomooapp.com
+DOMAIN,collect-my.moomooapp.com
+DOMAIN,collect-sg.moomooapp.com
+DOMAIN,collect.moomoobull.com
+DOMAIN,collect-us.moomoobull.com
+DOMAIN,collect-ca.moomoobull.com
+DOMAIN,collect-jp.moomoobull.com
+DOMAIN,collect-my.moomoobull.com
+DOMAIN,collect-sg.moomoobull.com
+DOMAIN,collect.moomoocn.com
+DOMAIN,collect-us.moomoocn.com
+DOMAIN,collect-ca.moomoocn.com
+DOMAIN,collect-jp.moomoocn.com
+DOMAIN,collect-my.moomoocn.com
+DOMAIN,collect-sg.moomoocn.com
 DOMAIN,collect.us.moomoocrypto.com
+
+# ==================== Broker · 老虎证券 Tiger Brokers ====================
+DOMAIN,dnha.play-analytics.com
+DOMAIN,eczp7ijd7o-default-sea.rum.aliyuncs.com
+
+# ==================== Broker · 华盛通 Valuable Capital ====================
+DOMAIN,sensors-api.hstong.com
+
+# ==================== Broker · 嘉信理财 Charles Schwab ====================
+DOMAIN,beacon.schwab.com
+DOMAIN,metric.schwab.com
+DOMAIN,smetric.schwab.com
+DOMAIN,clickstreamapi.schwab.com
+DOMAIN,jfk-log-api-gateway.schwab.com
+DOMAIN,metric.schwabinstitutional.com
+DOMAIN,metric.schwabplan.com
+DOMAIN,metrics.scottrade.com
+DOMAIN,smetrics.scottrade.com
+
+# ==================== Broker · 第一证券 Firstrade ====================
+DOMAIN,analytics.firstrade.net
 
 # ==================== Broker · 券商共用基础设施 ====================
 DOMAIN,cg.play-analytics.com
@@ -36,8 +133,18 @@ DOMAIN-SUFFIX,9oju31.launches.appsflyersdk.com
 DOMAIN-SUFFIX,sgqt0j.launches.appsflyersdk.com
 
 # ==================== Crypto · 币安 Binance ====================
+DOMAIN,log.bntrace.com
+DOMAIN,report.bntrace.com
+DOMAIN,sensors.saasexch.com
+DOMAIN,o588082.ingest.us.sentry.io
+DOMAIN,o529943.ingest.sentry.io
+DOMAIN,o529943.ingest.us.sentry.io
 DOMAIN,zftksc.cdn-settings.appsflyersdk.com
 DOMAIN,zftksc.launches.appsflyersdk.com
+
+# ==================== Crypto · OKX ====================
+DOMAIN,sentry.okg.com
+DOMAIN,sentry.coinall.ltd
 
 # ==================== Crypto · Bybit ====================
 DOMAIN-SUFFIX,ffbbbdc6d3c353211fe2ba39c9f744cd.com
@@ -46,7 +153,28 @@ DOMAIN-SUFFIX,ffe390afd658c19dcbf707e0597b846d.de
 # ==================== Crypto · Coinbase ====================
 DOMAIN,as.coinbase.com
 DOMAIN,events-service.coinbase.com
+DOMAIN,o4509113179111425.ingest.us.sentry.io
 DOMAIN-SUFFIX,cb-device-intelligence.com
+
+# ==================== Crypto · Kraken ====================
+DOMAIN,o552333.ingest.sentry.io
+
+# ==================== Crypto · HTX（火币） ====================
+DOMAIN,track.huobi.com
 
 # ==================== Crypto · MEXC ====================
 DOMAIN-SUFFIX,mexcsensors.com
+
+# ==================== 通用遥测服务（多家厂商共用） ====================
+DOMAIN,api-js.mixpanel.com
+DOMAIN,cdn.mxpnl.com
+DOMAIN,api3.branch.io
+DOMAIN,cdn.branch.io
+DOMAIN,www.google-analytics.com
+DOMAIN,ssl.google-analytics.com
+DOMAIN,analytics.google.com
+DOMAIN,stats.g.doubleclick.net
+DOMAIN,api.segment.io
+DOMAIN,cdn.segment.com
+DOMAIN,events.launchdarkly.com
+DOMAIN,engagements.appsflyer.com

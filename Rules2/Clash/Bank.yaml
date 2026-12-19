@@ -11,7 +11,6 @@ payload:
 
   # ==================== 汇丰 HSBC ====================
   - DOMAIN,cdnhsbcrhostorage.azureedge.net
-  - DOMAIN,log-58144bf0.we-stats.com
   - DOMAIN,hsbc.edge.sdk.awswaf.com
   - DOMAIN-SUFFIX,hsbc.com.hk
   - DOMAIN-SUFFIX,hsbc.com
@@ -80,9 +79,8 @@ payload:
   - DOMAIN-SUFFIX,hsbcyatirim.com.tr
   - DOMAIN-SUFFIX,zing.me
   - DOMAIN-SUFFIX,hsbcyatirim.com
-  - DOMAIN-SUFFIX,liveperson.net
-  - DOMAIN-SUFFIX,lpsnmedia.net
   - DOMAIN-SUFFIX,online-metrix.net
+  - DOMAIN-SUFFIX,mandsbank.co.uk
   - DOMAIN-SUFFIX,hsbc
   - DOMAIN-SUFFIX,hsbc.net
   - DOMAIN-SUFFIX,hsbcinnovationbanking.com
@@ -124,6 +122,7 @@ payload:
   - DOMAIN-SUFFIX,hsbc.co.jp
   - DOMAIN-SUFFIX,hsbc.fr
   - DOMAIN-SUFFIX,hsbctrinkaus.de
+  - DOMAIN-SUFFIX,we-stats.com
   - IP-CIDR,27.110.72.0/21,no-resolve
   - IP-CIDR,161.113.192.0/19,no-resolve
   - IP-CIDR,203.112.80.0/20,no-resolve
@@ -167,7 +166,6 @@ payload:
   # ==================== 建银亚洲 CCB (Asia) ====================
   - DOMAIN-SUFFIX,asia.ccb.com
   - DOMAIN-SUFFIX,hk.ccb.com
-  - DOMAIN-SUFFIX,ccbasia.com
   - DOMAIN-SUFFIX,ccbhk.com
   - IP-CIDR,203.89.6.0/23,no-resolve
   - IP-CIDR6,2001:df1:f4c0::/48,no-resolve
@@ -216,6 +214,7 @@ payload:
   # ==================== 平安壹账通银行 PAObank ====================
   - DOMAIN-SUFFIX,paob.com.hk
   - DOMAIN-SUFFIX,pingandb.com
+  - DOMAIN-SUFFIX,pingandb.com.hk
 
   # ==================== 富融银行 Fusion Bank ====================
   - DOMAIN-SUFFIX,fusionbank.com
@@ -226,6 +225,7 @@ payload:
   - DOMAIN-SUFFIX,antbank.mo
 
   # ==================== 奕丰 iFAST ====================
+  - DOMAIN,zapac2.zimperium.com
   - DOMAIN-SUFFIX,ifastgb.com
   - DOMAIN-SUFFIX,fsmone.com.hk
   - DOMAIN-SUFFIX,ifastfinancial.com.hk

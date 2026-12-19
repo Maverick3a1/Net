@@ -2,10 +2,10 @@
 # UPDATED: 2026-12-19
 # SOURCE: local, forecho, lingjing, luxinyu, ripestat, v2fly
 # VENDORS: 8
-# DOMAIN: 9
-# DOMAIN-SUFFIX: 269
-# IP-CIDR: 78
-# TOTAL: 356
+# DOMAIN: 7
+# DOMAIN-SUFFIX: 260
+# IP-CIDR: 69
+# TOTAL: 336
 payload:
 
   # ==================== 富途 Futu / moomoo ====================
@@ -20,9 +20,9 @@ payload:
   - DOMAIN-SUFFIX,panthertrade.com
   - DOMAIN-SUFFIX,moomoo.ca
   - DOMAIN-SUFFIX,moomootrust.com
+  - DOMAIN-SUFFIX,futubull.com
   - DOMAIN-SUFFIX,futu.cn
   - DOMAIN-SUFFIX,futu.link
-  - DOMAIN-SUFFIX,futu5.com
   - DOMAIN-SUFFIX,futuau.com
   - DOMAIN-SUFFIX,futuesop.com
   - DOMAIN-SUFFIX,futufin.com
@@ -38,17 +38,7 @@ payload:
   - DOMAIN-SUFFIX,moomooequity.com
   - DOMAIN-SUFFIX,moomootrustee.com
   - DOMAIN-SUFFIX,futuhongkong.com
-  - DOMAIN-SUFFIX,futu.com
-  - DOMAIN-SUFFIX,futu0.com
-  - DOMAIN-SUFFIX,futu1.com
-  - DOMAIN-SUFFIX,futu2.com
-  - DOMAIN-SUFFIX,futu3.com
-  - DOMAIN-SUFFIX,futu4.com
-  - DOMAIN-SUFFIX,futu6.com
-  - DOMAIN-SUFFIX,futu7.com
   - DOMAIN-SUFFIX,futu8.com
-  - DOMAIN-SUFFIX,futu9.com
-  - DOMAIN-SUFFIX,futuinc.com
   - DOMAIN-SUFFIX,futu.hk
   - DOMAIN-SUFFIX,ftesop.com
   - DOMAIN-SUFFIX,futubull.cn
@@ -139,6 +129,8 @@ payload:
   - DOMAIN-SUFFIX,tigershowtime.com
   - DOMAIN-SUFFIX,tigertrade.nz
   - DOMAIN-SUFFIX,tigertrade.co.nz
+  - DOMAIN-SUFFIX,tigerbrokers.co.uk
+  - DOMAIN-SUFFIX,tbdesk.com
   - DOMAIN-SUFFIX,itigergrowth.com
   - DOMAIN-SUFFIX,itigergrowtha.com
   - DOMAIN-SUFFIX,skytigris.cn
@@ -313,24 +305,15 @@ payload:
   - DOMAIN-SUFFIX,firstrade.us
 
   # ==================== 券商共用基础设施 ====================
-  - DOMAIN,shortconnv6.im.qcloud.com
-  - DOMAIN,loginv6.im.qcloud.com
-  - DOMAIN-SUFFIX,shortconn.im.qcloud.com
   - IP-CIDR,1.14.242.0/23,no-resolve
   - IP-CIDR,1.15.158.0/24,no-resolve
   - IP-CIDR,8.218.30.161/32,no-resolve
-  - IP-CIDR,14.152.91.0/24,no-resolve
-  - IP-CIDR,18.162.38.24/32,no-resolve
-  - IP-CIDR,18.163.254.94/32,no-resolve
-  - IP-CIDR,18.166.204.203/32,no-resolve
   - IP-CIDR,34.226.76.162/32,no-resolve
   - IP-CIDR,38.65.217.0/24,no-resolve
   - IP-CIDR,42.193.128.0/24,no-resolve
   - IP-CIDR,42.194.152.0/24,no-resolve
-  - IP-CIDR,43.130.30.0/24,no-resolve
   - IP-CIDR,43.130.170.0/24,no-resolve
   - IP-CIDR,43.132.106.6/32,no-resolve
-  - IP-CIDR,43.132.106.8/32,no-resolve
   - IP-CIDR,43.132.107.0/24,no-resolve
   - IP-CIDR,43.132.138.6/32,no-resolve
   - IP-CIDR,43.132.138.67/32,no-resolve
@@ -339,7 +322,6 @@ payload:
   - IP-CIDR,43.135.82.0/24,no-resolve
   - IP-CIDR,43.142.232.0/24,no-resolve
   - IP-CIDR,43.145.30.0/24,no-resolve
-  - IP-CIDR,43.152.182.46/32,no-resolve
   - IP-CIDR,43.153.191.0/24,no-resolve
   - IP-CIDR,43.153.233.0/24,no-resolve
   - IP-CIDR,43.153.234.107/32,no-resolve
@@ -364,7 +346,6 @@ payload:
   - IP-CIDR,119.28.218.0/23,no-resolve
   - IP-CIDR,119.29.48.0/23,no-resolve
   - IP-CIDR,119.91.244.0/23,no-resolve
-  - IP-CIDR,119.147.110.0/24,no-resolve
   - IP-CIDR,121.5.97.0/24,no-resolve
   - IP-CIDR,124.156.124.0/24,no-resolve
   - IP-CIDR,124.156.233.0/24,no-resolve
@@ -376,6 +357,5 @@ payload:
   - IP-CIDR,170.106.62.0/24,no-resolve
   - IP-CIDR,170.106.201.0/24,no-resolve
   - IP-CIDR,175.178.207.0/24,no-resolve
-  - IP-CIDR,183.60.225.0/24,no-resolve
   - IP-CIDR,193.112.84.0/24,no-resolve
   - IP-CIDR,193.112.234.0/24,no-resolve

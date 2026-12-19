@@ -2,11 +2,11 @@
 # UPDATED: 2026-12-19
 # SOURCE: local, acl4ssr, dler, logicrw, quixotic, ripestat, szkane, v2fly
 # VENDORS: 8
-# DOMAIN: 2
-# DOMAIN-SUFFIX: 143
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 137
 # DOMAIN-KEYWORD: 2
 # IP-CIDR: 3
-# TOTAL: 150
+# TOTAL: 143
 
 # ==================== 币安 Binance ====================
 DOMAIN-SUFFIX,bnbstatic.com
@@ -24,12 +24,6 @@ DOMAIN-SUFFIX,saasexch.co
 DOMAIN-SUFFIX,saasexch.com
 DOMAIN-SUFFIX,saasexch.info
 DOMAIN-SUFFIX,saasexch.io
-DOMAIN-SUFFIX,bnappzh.co
-DOMAIN-SUFFIX,bnappzh.com
-DOMAIN-SUFFIX,bnappzh.mobi
-DOMAIN-SUFFIX,bsc.getblock.io
-DOMAIN-SUFFIX,bscscan.com
-DOMAIN-SUFFIX,bnbzh.ac
 DOMAIN-KEYWORD,binance
 
 # ==================== OKX ====================
@@ -40,7 +34,8 @@ DOMAIN-SUFFIX,okx-dns2.com
 DOMAIN-SUFFIX,okx.cab
 DOMAIN-SUFFIX,okx.ac
 DOMAIN-SUFFIX,oklink.com
-DOMAIN-SUFFIX,okx.my
+DOMAIN-SUFFIX,okx.reise
+DOMAIN-SUFFIX,okx.pro
 DOMAIN-SUFFIX,okex.com
 DOMAIN-SUFFIX,okx.com.cdn.cloudflare.net
 DOMAIN-SUFFIX,xlayer.tech
@@ -48,7 +43,6 @@ DOMAIN-SUFFIX,okex.org
 
 # ==================== Bybit ====================
 DOMAIN,bybit-exchange.github.io
-DOMAIN,bybit.ada.support
 DOMAIN-SUFFIX,bybit.com
 DOMAIN-SUFFIX,bybitglobal.com
 DOMAIN-SUFFIX,bytick.com
@@ -79,6 +73,10 @@ DOMAIN-SUFFIX,byvault.io
 DOMAIN-SUFFIX,fassspay.com
 DOMAIN-SUFFIX,fassweb3.com
 DOMAIN-SUFFIX,pure-tg.com
+DOMAIN-SUFFIX,aaaa-bit.com
+DOMAIN-SUFFIX,aklf-bit.com
+DOMAIN-SUFFIX,theg-bit.com
+DOMAIN-SUFFIX,byffbb.com
 DOMAIN-SUFFIX,byabcde.com
 DOMAIN-SUFFIX,byapis.com
 DOMAIN-SUFFIX,byapps.net
@@ -94,7 +92,6 @@ DOMAIN-SUFFIX,wsot2022.com
 
 # ==================== Coinbase ====================
 DOMAIN-SUFFIX,coinbase.com
-DOMAIN-SUFFIX,coinbase.net
 DOMAIN-SUFFIX,cbhq.net
 DOMAIN-SUFFIX,gdax.com
 DOMAIN-SUFFIX,base.org
@@ -135,6 +132,7 @@ DOMAIN-SUFFIX,gateapi.io
 DOMAIN-SUFFIX,gate.hk
 DOMAIN-SUFFIX,gate51.club
 DOMAIN-SUFFIX,studiotv.net
+DOMAIN-SUFFIX,9global.net
 DOMAIN-SUFFIX,gate.tv
 DOMAIN-SUFFIX,gatedata.org
 DOMAIN-SUFFIX,gateio.live
@@ -148,13 +146,9 @@ DOMAIN-SUFFIX,htx.com.hk
 DOMAIN-SUFFIX,hbdm.com
 DOMAIN-SUFFIX,hbdm.vn
 DOMAIN-SUFFIX,hbdm.pro
-DOMAIN-SUFFIX,htx.net
 DOMAIN-SUFFIX,hbabit.com
 DOMAIN-SUFFIX,hbfile.net
 DOMAIN-SUFFIX,bitderiv.com
-DOMAIN-SUFFIX,heco-scan.com
-DOMAIN-SUFFIX,hecochain.com
-DOMAIN-SUFFIX,hecoview.com
 DOMAIN-KEYWORD,huobi
 
 # ==================== MEXC ====================
@@ -169,7 +163,6 @@ DOMAIN-SUFFIX,mexc.ae
 DOMAIN-SUFFIX,mexc.cl
 DOMAIN-SUFFIX,mexc.ee
 DOMAIN-SUFFIX,mexc.fm
-DOMAIN-SUFFIX,mexc.global
 DOMAIN-SUFFIX,mexc.us
 DOMAIN-SUFFIX,mexceu.com
 DOMAIN-SUFFIX,mexc.in
